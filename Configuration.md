@@ -1,4 +1,4 @@
-The configuration you have seen time and time again, bombarded with loads of comments.
+The configuration you have seen time and time again, bombarded with loads of comments. Using Notepad++, its much more relaxing to view!
 
 ```yaml
 # This is the configuration file for stability!
