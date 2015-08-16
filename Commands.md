@@ -1,3 +1,5 @@
+## For an ingame list, use /st
+
 /st can be used as an alias for /stability
 
 * /stability monitor - Toggles the monitor (/st mon)
