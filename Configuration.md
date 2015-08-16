@@ -1,4 +1,5 @@
-`# This is the configuration file for stability!
+```yaml
+# This is the configuration file for stability!
 # If you dont know what an option is, dont change it drastically!
 
 plugin:
@@ -32,4 +33,5 @@ algorithm:
         cull-tamable: false
   feature:
     map-graph: true
-`
+
+```
