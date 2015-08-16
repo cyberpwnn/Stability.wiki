@@ -98,3 +98,42 @@ algorithm:
     # Or inventory while monitoring. Disable this to not use the map.
     map-graph: true
 ```
+
+Generated, the config looks like this
+
+```yaml
+# This is the configuration file for stability!
+# If you dont know what an option is, dont change it drastically!
+
+plugin:
+  verbose: false
+  schema: 1.5
+algorithm:
+  tps-padding: 175
+  sample-count: 8
+  threshold:
+    ticks-per-second: 17.5
+    memory-percent: 33.0
+    chunk:
+      max-unloads-per-tick: 100
+      overload-threshold: 256
+      garbage-collection-ram: 128
+    redstone:
+      max-updates-per-rtick: 64
+      action-break-clocks: true
+    cull:
+      adaptive:
+        enable: true
+        mobs-per-chunk: 35
+        mobs-hostile-per-chunk: 0
+        mobs-peaceful-per-chunk: 0
+      active:
+        enable: true
+        mobs-per-chunk: 100
+        mobs-hostile-per-chunk: 0
+        mobs-peaceful-per-chunk: 0
+      other:
+        cull-tamable: false
+  feature:
+    map-graph: true
+```
