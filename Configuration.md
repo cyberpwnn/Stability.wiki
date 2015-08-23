@@ -97,6 +97,24 @@ algorithm:
     # And, the map is not able to be dropped, also denying you to use any chest
     # Or inventory while monitoring. Disable this to not use the map.
     map-graph: true
+    # Settings for the dispatcher
+    dispatcher:
+      # Change the update speed of when to dispatch stats to monitors
+      display-ticks: 5
+      # Should the dispatcher slow down even further when many players are monitoring
+      dispatcher-suppression:
+        # The amount to trigger stability to suppress dispatching.
+        monitor-threshold: 6
+        # Set the dispatch speed if the threshold above is met
+        # In this case if more than 6 players are monitoring, set the update speed to 1 per sec
+        display-ticks: 20
+    # The stack trace tracer tracks all plugins events and determines its impact
+    # This can cause a decent amount of lag, it is recommended you keep the max trace limit.
+    stack-trace-tracer:
+      # Disable this if you dont use it, so others cant use it either.
+      enable: true
+      # Set the maximum time a player can trace all plugins. (30 seconds is 600 ticks)
+      max-tick-trace: 600
 ```
 
 Generated, the config looks like this
@@ -107,7 +125,7 @@ Generated, the config looks like this
 
 plugin:
   verbose: false
-  schema: 1.5
+  schema: 1.5.3
 algorithm:
   tps-padding: 175
   sample-count: 8
@@ -136,4 +154,12 @@ algorithm:
         cull-tamable: false
   feature:
     map-graph: true
+    dispatcher:
+      display-ticks: 5
+      dispatcher-suppression:
+        monitor-threshold: 6
+        display-ticks: 20
+    stack-trace-tracer:
+      enable: true
+      max-tick-trace: 600
 ```
